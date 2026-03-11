@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Look-up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <h1>Student search</h1>
+
+        <input type="text" id="searchInput" placeholder="Search by name...">
+        <p id="validation"></p>
+
+        <ul id="userList"></ul>
+    </div>
+
+    <div id="backDrop" class="hidden"></div>
+
+    <div id="modal" class="hidden">
+       <button id="closeBtn">x</button>
+        <div id="modalContent">
+             
+        </div>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
